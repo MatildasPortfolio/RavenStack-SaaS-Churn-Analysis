@@ -103,6 +103,7 @@ Power Pivot was used to work with the related datasets and support calculations 
 The analysis was divided into three areas to provide a broader understanding of customer churn.
 
 **4.1 Customer Churn Analysis
+
 Objective: To understand the scale of customer churn and identify patterns among customers who left the business.
 
 The analysis examined:
@@ -118,6 +119,7 @@ Out of 500 customers, 352 had churned, representing a customer churn rate of 70.
 
 
 **4.2 Revenue Churn Analysis**
+
 Objective: To understand the financial impact of customer churn and identify periods and customer groups contributing to revenue loss.
 
 The analysis examined:
@@ -132,6 +134,7 @@ The analysis examined:
 December 2024 recorded a significant increase in churned monthly recurring revenue, reaching approximately $574.6K across 117 churn events. Enterprise customers accounted for approximately $473.4K of the December churned MRR. This finding highlights the financial impact of customer churn and the importance of monitoring revenue loss across customer segments, particularly those contributing a larger share of recurring revenue.
 
 **4.3 Customer Activity Churn Analysis**
+
 Objective: To examine whether customer activity and support related patterns differed between churned and retained customers.
 
 The analysis examined:
@@ -151,19 +154,19 @@ The analysis did not reveal a clear decline in customer activity during the 30 d
 
 Three dashboards were developed in Excel to present the findings in a clear and accessible format. The dashboard presents the overall customer churn situation, highlighting the number of churned and retained customers and the overall churn rate. Its purpose is to help viewers understand the scale of customer loss and identify patterns across the available customer categories.
 
-Here is a link showing the customer churn dashboard: 
+Here is a link showing the customer churn dashboard: [https://github.com/MatildasPortfolio/RavenStack-SaaS-Churn-Analysis/blob/main/RS%20Customer%20Churn%20Dashboard.png]
 
 **5.2 Revenue Churn Dashboard**
 
 The dashboard focuses on the financial impact of customer churn. It presents recurring revenue loss and monthly trends, with particular attention to the December 2024 spike. It also highlights the contribution of different customer segments to the revenue lost through churn.
 
-Here is a link showing the revenue churn dashboard: 
+Here is a link showing the revenue churn dashboard: [https://github.com/MatildasPortfolio/RavenStack-SaaS-Churn-Analysis/blob/main/RS%20Revenue%20Churn%20Dashboard.png]
 
 **5.3 Activity Churn Dashboard**
 
 The dashboard compares feature usage, errors, support interactions, and satisfaction between churned and retained customers. It also examines average customer activity during the 30 days before churn to determine whether usage showed a noticeable decline.
 
-Here is a link showing the activity churn dashboard: 
+Here is a link showing the activity churn dashboard: [https://github.com/MatildasPortfolio/RavenStack-SaaS-Churn-Analysis/blob/main/RS%20Activity%20Churn%20Dashboard.png]
 
 **5.4 Dashboard Design Approach**
 The dashboards were designed around the business questions guiding the analysis. Relevant KPIs, PivotTables, and charts were used to present the findings. Each chart also included a short insight beneath it to explain what the data was showing and help viewers understand the main takeaway without having to interpret every visual independently. The aim was to make the dashboards informative, easy to navigate, and useful for business decision-making.
