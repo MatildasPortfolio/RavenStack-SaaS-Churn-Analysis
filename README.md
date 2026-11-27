@@ -171,10 +171,10 @@ Here is a link showing the activity churn dashboard: [https://github.com/Matilda
 **5.4 Dashboard Design Approach**
 The dashboards were designed around the business questions guiding the analysis. Relevant KPIs, PivotTables, and charts were used to present the findings. Each chart also included a short insight beneath it to explain what the data was showing and help viewers understand the main takeaway without having to interpret every visual independently. The aim was to make the dashboards informative, easy to navigate, and useful for business decision-making.
 
-6. Key Findings
+## 6. Key Findings
 The analysis produced several important findings across the three dashboards.
 
-1.** High customer churn:** 352 out of 500 customers had churned, resulting in a churn rate of 70.4%.
+1. **High customer churn:** 352 out of 500 customers had churned, resulting in a churn rate of 70.4%.
 
 2. **Significant December revenue loss:** December 2024 recorded approximately $574.6K in churned MRR across 117 churn events.
 
